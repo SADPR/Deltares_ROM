@@ -1,0 +1,6 @@
+/results/
+/training_set/
+/gid_output/
+/fom.log
+/*.post.lst
+__pycache__/

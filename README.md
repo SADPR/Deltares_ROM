@@ -34,6 +34,10 @@ The `Kratos_Deltares_ROM` branch re-enables these calculations, which are curren
 - **[C-Phi/Plaxis_CPhi_Benchmark](C-Phi/Plaxis_CPhi_Benchmark/)**: Advanced benchmark using a PLAXIS mesh and U_Pw solver.
 - **[C-Phi/C-Phi_reduction_process](C-Phi/C-Phi_reduction_process/)**: Basic verification test for the $c-\phi$ reduction algorithm.
 
+### J2 plasticity verification
+
+The plate-with-a-hole case replays its training loads with the native Kratos FOM and global Galerkin PROM. The runbook lists the required Kratos applications and the commands for each run. [Uxue_Plasticity runbook](Uxue_Plasticity/README.md)
+
 
 <!-- 
 NOTE ON PLAXIS BENCHMARK:
